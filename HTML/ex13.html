@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <div id="div1">
+            <p id = "id1">This is pargrapgh1</p>
+            <p id = "id2"> This is paragraph2</p>
+        </div>
+        <script>
+            const para = document.createElement("p")
+            const node = document.createTextNode("This is new")
+            para.appendChild(node)
+            const ele = document.getElementById("div1")
+            ele.appendChild(para)
+
+            var t = document.getElementById("id1")
+            t.remove()
+        </script>
+    </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <form id="myform">
+            <input type="text" name="username" placeholder="username">
+            <input type="password" name="password" placeholder="password">
+            <button type="Submit">Submit</button>
+
+        </form>
+<div id="id1">Sample message</div>
+<script>
+    const form1 = document.getElementById("myform")
+    const div1 = document.getElementById("id1")
+
+    form1.addEventListener("input", function(event){
+        if(event.target.nodeName==='INPUT'){
+            div1.innerHTML = "" + event.taregt.name + " " + event.taregt.value
+        }
+    })
+
+        function fn(){
+            const t = document.forms["form1"]["username"].value
+            alert("22222" + " " + t)
+        }
+    
+</script>
+    </body>
+</html>

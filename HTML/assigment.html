@@ -1,0 +1,162 @@
+<html>
+ 
+<head>
+    <title>Search Page</title> <!-- Title of the WebPage -->
+    <link rel="icon" href="./Images/breakfast.jpg" /> <!-- Icon of WebPage -->
+    <!-- Linking Bootstrap through CDN  -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Linking External CSS  -->
+    <link rel="stylesheet" href="./search.css" />
+</head>
+ 
+ 
+<body style="background-color: rgb(23, 130, 160);">
+    <div>
+        <!-- Heading of the Restaurant -->
+        <div class="heading">Birthday cakes in Bengaluru</div>
+        <!-- Dividing the Page Layout in 2 parts with display property -->
+        <div style="padding-left: 15px;" >
+            <!-- Left Div : Filter Block -->
+            <div class="small">
+                <div class="filter-options" style="background-color: beige;">
+                    <div class="filter-heading">Filters</div>
+                    <div class="Select-Location">Select Location</div>
+                    <!-- Location DD -->
+                    <select class="Rectangle-2236">
+                        <option>Select</option>
+                        <option>Bengaluru</option>
+                    </select>
+                    <!-- Cuisine Checkboxes -->
+                    <div class="Flavours">Flavours</div>
+                    <div>
+                        <input type="checkbox" />
+                        <span class="checkbox-items">Black current</span>
+                    </div>
+                    <div>
+                        <input type="checkbox" />
+                        <span class="checkbox-items">Butter Scotch</span>
+                    </div>
+                    <div>
+                        <input type="checkbox" />
+                        <span class="checkbox-items">Straberry</span>
+                    </div>
+                    <div>
+                        <input type="checkbox" />
+                        <span class="checkbox-items">Chocolate</span>
+                    </div>
+                    <div>
+                        <input type="checkbox" />
+                        <span class="checkbox-items">Pineapple</span>
+                    </div>
+ 
+                <!-- Cost for Two radio button options -->
+                    <div class="Flavour">Cost</div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">Less than &#8377; 500</span>
+                    </div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">&#8377; 500 to &#8377; 1000</span>
+                    </div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">&#8377; 1000 to &#8377; 1500</span>
+                    </div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">&#8377; 1500 to &#8377; 2000</span>
+                    </div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">&#8377; 2000 +</span>
+                    </div>
+                    <!-- Sort radio button options -->
+                    <div class="Flavour">Sort</div>
+                    <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">Price low to high</span>
+                    </div>
+ 
+                   <div>
+                        <input type="radio" />
+                        <span class="checkbox-items">Price high to low</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Div : Items Block -->
+            <!-- vertical-align: top property to move div at the top -->
+            <div class="big vertical" >
+                <!-- Item Block -->
+                <div class="Item" style="background-color: beige;">
+                    <div>
+                        <div class="small-item vertical">
+                            <img class="img" src="./images/cake1.jpg" />
+                        </div>
+                        <div class="big-item">
+                            <div class="rest-name">The Cake world</div>
+                            <div class="rest-location">2nd cross</div>
+                            <div class="rest-address">Shop 1, Plot A, Samruddhi Complex, Nagarbhavi</div>
+                        </div>
+                    </div>
+                    <hr />
+                    <div>
+                        <div class="margin-left" >
+                            <div class="Chocolate">Flavour : Chocolate</div>
+                            <div class="Cost">
+                            Cost: ₹<span id="price">900</span>
+                            <select id="weight-select">
+                                <option value="250">250g</option>
+                                <option value="500">500g</option>
+                                <option value="1000" selected>1kg</option>
+                            </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+ 
+               <!-- Item Block -->
+                <div class="Item" style="background-color: beige;">
+                    <div>
+                        <div class="small-item vertical">
+                            <img class="img" src="./images/cake2.jpg" />
+                        </div>
+                        <div class="big-item">
+                            <div class="rest-name">Cakes and Bakes</div>
+                            <div class="rest-location">5th block</div>
+                            <div class="rest-address">Shop 5, Plot E, Amulya Complex, JP Nagar</div>
+                        </div>
+                    </div>
+                    <hr />
+                    <div>
+                        <div class="margin-left">
+                            <div class="Straberry">Flavour : Straberry</div>
+                            <div class="Cost">
+                            Cost: ₹<span id="price">800</span>
+                            <select id="weight-select">
+                                <option value="250">250g</option>
+                                <option value="500">500g</option>
+                                <option value="1000" selected>1kg</option>
+                            </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pagination Block  -->
+                <div class="pagination">
+                    <a href="#">&laquo;</a>
+                    <a href="#">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                    <a href="#">6</a>
+                    <a href="#">&raquo;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+ 
+</html>

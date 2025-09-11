@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>This is Exmaple of events</h1>
+        <div id="test">TTTT</div>
+        <button onclick="this.style.color='red'">Click</button>
+        <button onclick="fn()">Click</button>
+        <button onclick="fn2()">Click2</button>
+        <script>
+            function fn(){
+                var t = document.getElementById("test")
+                t.style.backgroundColor="blue"
+
+            } function fn2(){
+                var t = document.getElementById("test")
+                t.style.fontSize="25px"
+                
+            }
+        </script>
+    </body>
+</html>
